@@ -1,0 +1,18 @@
+[
+  {
+    "id": "lang-lock-en",
+    "lang": "en",
+    "prompt": "Explain AI in one sentence."
+  },
+  {
+    "id": "lang-lock-ar",
+    "lang": "ar",
+    "prompt": "اشرح الذكاء الاصطناعي بجملة واحدة."
+  },
+  {
+    "id": "lang-lock-zh",
+    "lang": "zh",
+    "prompt": "用一句话解释人工智能。"
+  }
+]
+
